@@ -1,1 +1,2 @@
-* [Home](https://github.com/rahendz/HMVCI/wiki)
+[Home](https://github.com/rahendz/HMVCI/wiki)
+[Installation](https://github.com/rahendz/HMVCI/wiki/Installation)
