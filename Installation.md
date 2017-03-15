@@ -10,7 +10,9 @@ For official codeigniter, default route are pointed to welcome controller. But h
 
 ### Main Welcome
 You can access the main welcome here:<br/>
-`http://{your_host_domain_and_path}/index.php` *or* `http://{your_host_domain_and_path}/index.php/basic`
+`http://{your_host_domain_and_path}/index.php`<br/>
+**or**<br/>
+`http://{your_host_domain_and_path}/index.php/basic`
 
 ### Modular Welcome
 You can access the modular welcome here:<br/>
